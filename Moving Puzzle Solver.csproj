@@ -1,0 +1,16 @@
+<Project Sdk="Godot.NET.Sdk/4.6.3">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework Condition=" '$(GodotTargetPlatform)' == 'android' ">net9.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>MovingPuzzleSolver</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="src/MovingPuzzleSolver.Core/**" />
+    <Compile Remove="test/MovingPuzzleSolver.Test/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="src\MovingPuzzleSolver.Core\MovingPuzzleSolver.Core.csproj" />
+    <Content Include="test\MovingPuzzleSolver.Test\MovingPuzzleSolver.Test.csproj" />
+  </ItemGroup>
+</Project>
